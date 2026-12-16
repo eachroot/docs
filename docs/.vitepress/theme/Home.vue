@@ -65,6 +65,7 @@ const quick = [
     <footer>
       <a :href="t('https://eachroot.org/', 'https://eachroot.org/zh/')"><img class="root-logo" src="/eachroot.svg" width="116" height="25" alt="EachRoot"></a>
       <a :href="t('/zh/', '/')">{{ t('简体中文', 'English') }}</a>
+      <a :href="t('https://status.eachroot.org/', 'https://status.eachroot.org/zh/')">{{ t('Service status', '服务状态') }}</a>
       <a href="https://github.com/eachroot/docs/issues">{{ t('Report a docs issue', '反馈文档问题') }}</a>
     </footer>
   </main>

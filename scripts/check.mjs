@@ -64,6 +64,8 @@ for (const path of expected) {
   assert.equal(alternates.en, origin + (zh ? other : path))
   assert.equal(alternates['x-default'], alternates.en)
   assert(links.has(other), path + ' needs a language switch')
+  assert(links.has('https://status.eachroot.org/' + (zh ? 'zh/' : '')), path + ' missing status link')
+  assert(!html.includes('https://ethna.me/ipfs/'), path + ' unsupported public gateway route')
   if (path.endsWith('/')) for (const route of routes.slice(1)) assert(links.has(path + route), route)
   pages.set(path, ids)
 }
