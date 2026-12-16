@@ -17,7 +17,9 @@ Use [KinPage for Windows from the Store](/kinpage/install) with the comments plu
 
 Save and republish. Visit the actual HTTPS article. KinPage publishes the component at `kinpage-plugins/kintalk/comments.js` with the site, so leave the CDN snippet out of custom code.
 
-Expect one discussion area below the article. Check that reading works without a signer. With a Nostr browser signer, you can test a public [comment and reply](/kintalk/threads) on a dedicated article.
+Expect one discussion area below the article. With KinTalk-kit 1.1 or later, try a [guest comment and reply](/kintalk/threads) on a dedicated test article without an extension.
+
+Pages published by Store 0.3.0 use an older script that requires a Nostr signer. Updating the CDN does not change those pages. Republish using a KinPage build that includes the updated component, then check for **Post as** on the new page. Do not add a second script.
 
 ## If two forms appear
 

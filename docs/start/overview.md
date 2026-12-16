@@ -15,7 +15,7 @@ description: "Choose the parts you need for a personal website, from local writi
 | Add a discussion to an existing blog | [KinTalk](/kintalk/embed) | An HTTPS article template |
 | Post from my phone | [KinLink](/kinlink/pair) | KinPage on Windows and an [Android build](/kinlink/android) |
 
-You can write and publish in KinPage without an EachRoot account. The hosted KinPin console has its own sign-in. Readers can open public pages in a browser. Posting a comment requires a Nostr signer.
+You can write and publish in KinPage without an EachRoot account. The hosted KinPin console has its own sign-in. Readers can open public pages in a browser. With the current KinTalk widget, readers can comment as guests or choose a Nostr signer.
 
 ## Follow one post
 

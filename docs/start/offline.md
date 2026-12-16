@@ -21,6 +21,6 @@ Publishing a CID gives you an address for a version. To retrieve it, readers nee
 
 Quit KinPage, including its tray process. On another device using a different network, open a fresh private window. Visit the hosted URL, open the article directly and check the phrase, image and styling. Compare the snapshot if the content looks old.
 
-If using [KinTalk](/kintalk/kinpage), check that the discussion loads. On a test article, two consenting readers with signers can exchange a public comment and reply. The comment relay must be online. New [phone submissions](/kinlink/send) still require the desktop to come back online.
+If using [KinTalk](/kintalk/kinpage), check that the discussion loads. On a test article, two consenting readers can exchange a public comment and reply using the identities offered on the page. The comment relay must be online. New [phone submissions](/kinlink/send) still require the desktop to come back online.
 
 If the snapshot works but a custom name fails, check the [domain mapping](/kinpage/domains) before publishing again.

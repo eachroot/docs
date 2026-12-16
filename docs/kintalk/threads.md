@@ -1,12 +1,18 @@
 ---
-description: "Use a Nostr signer, keep a discussion attached to the right article and understand what a site owner can hide."
+description: "Post as a guest or use a Nostr signer. Learn how to reply, manage a discussion and keep it attached to the right article."
 ---
 
 # Replies, moderation and topic migration
 
 ## Post and reply
 
-Reading public comments requires no account. To write, use a browser with a NIP-07 signer. On a test article, compose a public message, review the signing prompt and approve it only if the content and identity are correct. Never paste a private key into a website.
+In KinTalk-kit 1.1 and later, leave **Post as** set to **Guest**, write your comment and choose **Post comment**. No account or extension is required. To answer someone, choose **Reply** below their message and then **Post reply**.
+
+- **Guest** creates an identity on first send. The same browser can use it on other articles on this site. Changing browsers or domains, clearing site data or closing a private session can leave you without that identity. Your published messages may remain visible.
+- **Temporary guest** is offered when the page cannot save or access your guest identity. The draft stays in place. Choose the temporary option and send again. Reloading the page loses this identity.
+- **Nostr signer** uses your own NIP-07 identity. Check the text and identity in the signing window before approving. Cancelling does not send as a guest. Never paste a private key into a website.
+
+If there is no identity selector, the page may still include an older script. The site owner can [update the KinPage site](/kintalk/kinpage) or [update the embedded script](/kintalk/embed).
 
 Reload the page. Use the reply action on the original comment and verify the reply stays under that parent. Nostr public keys and signed messages can be visible to people outside your website.
 

@@ -6,6 +6,8 @@ description: "Add a Nostr discussion to a static HTTPS article using KinTalk-kit
 
 Use this guide for a blog or static site where you edit the HTML. If KinPage already publishes the component, use its [built-in settings](/kintalk/kinpage) instead.
 
+Readers can [post as guests](/kintalk/threads) without installing an extension. Existing pages using the hosted v1 script receive updates after the browser cache expires. If you serve a local copy, replace it with the updated build and refresh the page.
+
 ## Add one script
 
 Insert this once in the article template, after the article body. Publish the change to a test page over HTTPS.
