@@ -1,0 +1,35 @@
+---
+description: "选择 Windows x64 商店版或 GitHub 独立安装包，核对版本和升级后的站点数据。"
+---
+
+# 安装与升级邻页
+
+[KinPage（邻页）](https://kinpage.eachroot.org/zh/) 适用于 Windows x64。商店版和独立安装包分别发布。已经安装过的电脑，建议沿用原来的安装渠道更新。
+
+## Microsoft Store 商店版
+
+1. 打开[邻页商店条目](https://apps.microsoft.com/detail/9NJ4SKP15ZSD)，选择安装或更新。
+2. 如果已经安装，可在商店的库中检查更新。保留现有应用和站点数据。
+3. 启动邻页。在 Windows「设置 → 应用 → 已安装的应用」中查看版本，再确认站点能正常打开。
+
+商店版 **0.3.0** 包含邻语评论插件。各篇指南适用的版本见[版本与发布渠道](/zh/help/releases)。
+
+## 独立安装包
+
+打开 [GitHub 0.2.0 发布页](https://github.com/eachroot/kinpage/releases/tag/v0.2.0)，从同一次发布下载 `kinpage-safe-setup-0.2.0-amd64.exe` 和 `SHA256SUMS.txt`。在下载目录用 PowerShell 运行以下命令。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\kinpage-safe-setup-0.2.0-amd64.exe
+```
+
+找到校验文件中对应同名安装包的那一行，逐位比对。数值不一致时停止安装。核对发布来源，留意 Windows 安全提示。运行安装包前先退出邻页。
+
+在 **0.2.0** 中，托管地址手动填写 `https://kinpin.eachroot.com`，手机配对地址填写 `https://kinlink.eachroot.com`。内置邻语评论需要更新的版本。
+
+## 升级前后检查
+
+- 等待在途发布结束，先[备份资料库和草稿](/zh/kinpage/backup)。
+- 更新后打开旧站点，核对 IPNS 名称，打开一篇已保存的草稿，再预览一篇带图文章。
+- 如果站点没有出现，先保留原资料库，核对 Windows 用户、安装渠道和数据目录，暂缓新建同名站点。
+
+接下来可以[创建第一个站点](/zh/start/first-site)或[连接手机](/zh/kinlink/pair)。
