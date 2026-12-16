@@ -20,6 +20,9 @@ const section = computed(() => groups.find(group =>
       <a class="back-site" :href="zh ? 'https://eachroot.org/zh/' : 'https://eachroot.org/'">
         {{ zh ? '森邻官网' : 'EachRoot website' }}
       </a>
+      <a class="back-site" :href="zh ? 'https://status.eachroot.org/zh/' : 'https://status.eachroot.org/'">
+        {{ zh ? '服务状态' : 'Service status' }}
+      </a>
     </template>
     <template #not-found>
       <main class="missing">

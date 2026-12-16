@@ -6,11 +6,13 @@ description: "Find the first failed step when a site is stale, an image is missi
 
 Keep the original draft and task receipt. Start with the last step you know worked.
 
+Check [EachRoot Status](https://status.eachroot.org/) for recent problems with the relay, gateway, hosting API or websites. Open a row to see exactly what was tested. If the checks pass, continue below to check your site, account or device.
+
 ## The preview works but the public site fails
 
 1. Verify that the reader URL starts with HTTPS and points to a public host. Check **Publish Tasks** for the correct site.
 2. Open the IPFS status panel at the bottom of the left rail. Keep the node connected and check whether the site root was published and IPNS updated.
-3. Compare a direct version link with the [name-based link](/kinpage/domains). If only the name is stale, check name resolution before rebuilding. If neither opens, ensure a provider has the complete site.
+3. If you use KinPin, compare its [verified snapshot](/kinpin/verify) with the [name-based link](/kinpage/domains). If only the name is stale, check name resolution before rebuilding. If neither opens, ensure a provider has the complete site.
 
 ## The homepage is old or an image is missing
 

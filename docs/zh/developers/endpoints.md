@@ -6,6 +6,8 @@ description: "查询森邻产品网站、服务接口、WebSocket 连接和读�
 
 ## 项目网站
 
+[服务状态页](https://status.eachroot.org/zh/)展示最近的公开检查。[JSON 接口](https://status.eachroot.org/api/status.json)提供当前状态 `state` 和检查时间 `checkedAt`（Unix 毫秒时间戳）。`unknown` 表示缺少有效采样或数据已过期。
+
 [EachRoot 森邻](https://eachroot.org/zh/)介绍整个生态。[KinPage](https://kinpage.eachroot.org/zh/)、[KinPin](https://kinpin.eachroot.org/zh/)、[KinTalk](https://kintalk.eachroot.org/zh/)、[KinLink](https://kinlink.eachroot.org/zh/) 各有独立产品站。项目介绍和文档使用 `eachroot.org`。在应用中配置服务时，请按下表选择。
 
 ## 官方服务
@@ -24,6 +26,6 @@ description: "查询森邻产品网站、服务接口、WebSocket 连接和读�
 
 ## 读者地址
 
-[Ethna 网关](https://ethna.me/)负责访问公开内容。`/ipfs/<CID>/` 指定一个版本，`/ipns/<名称>/` 跟踪可更新的名称。支持的 ENS 名称可以使用 `https://<名称>.ethna.me/`。要访问邻存已核验的副本，使用[服务返回的网址](/zh/kinpin/verify)。`https://dns.ethna.me/dns-query` 是 DNS over HTTPS 端点。
+[Ethna 网关](https://ethna.me/)负责访问公开内容。通过 `https://ethna.me/ipns/<名称>/` 访问可更新的名称。发布回执中的 `/ipfs/<CID>` 标识某个版本，Ethna 根域没有开放这条访问路径。支持的 ENS 名称可以使用 `https://<名称>.ethna.me/`。要访问邻存已核验的副本，使用[服务返回的网址](/zh/kinpin/verify)。`https://dns.ethna.me/dns-query` 是 DNS over HTTPS 端点。
 
 只读检查步骤见[接口与回执](/zh/developers/api)。

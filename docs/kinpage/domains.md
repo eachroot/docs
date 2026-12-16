@@ -11,11 +11,11 @@ First get a working [published site](/start/first-site). Keep its IPNS name and 
 | Address | What it opens |
 | --- | --- |
 | `https://ethna.me/ipns/<name>/` | The version resolved for an IPNS name |
-| `https://ethna.me/ipfs/<cid>/` | A specific content root, while the data is available |
+| Snapshot URL copied from [KinPin](/kinpin/verify) | A specific edition while the snapshot is retained |
 | `https://<label>.ethna.me/` | The gateway view for a supported single-label ENS name |
 | Hosted URL from [KinPin](/kinpin/verify) | The most recent verified snapshot |
 
-Replace the angle-bracketed text. Use a stable name for regular readers and a versioned link when citing a specific edition.
+Replace the angle-bracketed text. Use a stable name for regular readers. To cite an edition, copy its snapshot URL. The `/ipfs/<cid>` path in a publish receipt identifies content. The public Ethna root domain does not serve that path.
 
 ## Connect a name
 
