@@ -1,0 +1,21 @@
+{
+  "name": "eachroot-docs",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "check": "node scripts/check.mjs",
+    "test": "npm run build && npm run check && node scripts/browser.mjs"
+  },
+  "devDependencies": {
+    "parse5": "8.1.1",
+    "playwright-core": "1.66.0",
+    "vitepress": "2.0.0-alpha.21",
+    "vue": "3.5.47"
+  }
+}
