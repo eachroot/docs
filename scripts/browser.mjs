@@ -18,6 +18,8 @@ async function open(path) {
   const response = await page.goto(origin + path)
   assert.equal(response.status(), 200, path)
   await page.locator('h1').first().waitFor()
+  // An SSR heading can appear before the route chunk mounts the keyboard listeners.
+  await page.waitForFunction(() => Boolean(document.getElementById('app')?.__vue_app__))
   await page.evaluate(() => document.fonts.ready)
 }
 async function fits() {
