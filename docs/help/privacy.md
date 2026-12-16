@@ -8,7 +8,7 @@ description: "Understand what leaves your devices, protect backups and pairing c
 
 - **Drafts** stay on the device where you edit them until you submit or publish. Review attachments, filenames, location metadata and public site settings.
 - **Published files** may be fetched, pinned and copied independently. Replacing a page or requesting search engines to skip it cannot recall all copies.
-- **Comments** use public signed events. Use a trusted signer and review the request. Keep private keys outside the article and the site configuration.
+- **Comments** use public signed events. The guest option stores an identity in the browser for this site, starting with the first post. Other scripts from the same origin can access site storage. Clearing site data loses this identity and does not remove public messages. For an existing Nostr identity, use a trusted signer and review the request. Keep private keys outside articles and settings.
 
 ## Protect access
 
