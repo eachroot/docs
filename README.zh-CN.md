@@ -1,6 +1,6 @@
 # [![森邻文档 EachRoot Docs](readme-assets/header.svg)](https://docs.eachroot.org/zh/)
 
-[English](README.md) · **简体中文** · [全部指南](https://docs.eachroot.org/zh/) · [认识森邻](https://docs.eachroot.org/zh/start/overview.html)
+[English](README.md) · **简体中文** · [全部指南](https://docs.eachroot.org/zh/) · [认识森邻](https://docs.eachroot.org/zh/start/overview.html) · [森邻官网](https://eachroot.org/zh/)
 
 从发布第一篇文章开始，搭建自己的站点，让读者随时访问、留言和回复。
 
@@ -13,7 +13,7 @@
 | **[用邻存托管站点](https://docs.eachroot.org/zh/kinpin/connect.html)** | [核对根 CID](https://docs.eachroot.org/zh/kinpin/verify.html) 后，关闭发布用的电脑，试着从另一台设备打开快照。 |
 | 给[邻页站点](https://docs.eachroot.org/zh/kintalk/kinpage.html)或[其他网站](https://docs.eachroot.org/zh/kintalk/embed.html)**加评论** | 打开已发布的文章，正文下方应当只有一个讨论区。 |
 
-遇到问题时，先[核对安装版本](https://docs.eachroot.org/zh/help/releases.html)和[服务状态](https://status.eachroot.org/zh/)，再按[常见问题](https://docs.eachroot.org/zh/help/troubleshooting.html)逐步排查。
+**使用帮助** · [版本与发布渠道](https://docs.eachroot.org/zh/help/releases.html) · [服务状态](https://status.eachroot.org/zh/) · [常见问题排查](https://docs.eachroot.org/zh/help/troubleshooting.html) · [隐私与安全](https://docs.eachroot.org/zh/help/privacy.html)
 
 **自建与开发** · [选择自建服务](https://docs.eachroot.org/zh/hosting/choose.html) · [域名与协议](https://docs.eachroot.org/zh/developers/endpoints.html) · [接口与回执](https://docs.eachroot.org/zh/developers/api.html)
 

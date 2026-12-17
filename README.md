@@ -1,6 +1,8 @@
+<a name="eachroot-docs--森邻文档"></a>
+
 # [![EachRoot Docs](readme-assets/header.svg)](https://docs.eachroot.org/)
 
-**English** · [简体中文](README.zh-CN.md) · [Browse all guides](https://docs.eachroot.org/) · [How EachRoot works](https://docs.eachroot.org/start/overview.html)
+**English** · [简体中文](README.zh-CN.md) · [Browse all guides](https://docs.eachroot.org/) · [How EachRoot works](https://docs.eachroot.org/start/overview.html) · [EachRoot website](https://eachroot.org/)
 
 Build your personal site, keep it online and connect with readers on your own terms.
 
@@ -13,7 +15,7 @@ Build your personal site, keep it online and connect with readers on your own te
 | **[Keep a site online](https://docs.eachroot.org/kinpin/connect.html)** with KinPin | [Verify the root CID](https://docs.eachroot.org/kinpin/verify.html) and open a snapshot with your computer off. |
 | **Add comments** [in KinPage](https://docs.eachroot.org/kintalk/kinpage.html) or [on another website](https://docs.eachroot.org/kintalk/embed.html) | Open a published article and look for a single discussion area below it. |
 
-If a step fails, check [your release channel](https://docs.eachroot.org/help/releases.html), [service status](https://status.eachroot.org/) and the [troubleshooting guide](https://docs.eachroot.org/help/troubleshooting.html).
+**Help** · [Release channels](https://docs.eachroot.org/help/releases.html) · [Service status](https://status.eachroot.org/) · [Troubleshooting](https://docs.eachroot.org/help/troubleshooting.html) · [Privacy and security](https://docs.eachroot.org/help/privacy.html)
 
 **For operators and developers** · [Choose a service to host](https://docs.eachroot.org/hosting/choose.html) · [Domains and protocols](https://docs.eachroot.org/developers/endpoints.html) · [APIs and receipts](https://docs.eachroot.org/developers/api.html)
 
