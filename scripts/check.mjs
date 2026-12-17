@@ -22,6 +22,22 @@ assert.equal(read('CNAME').trim(), 'docs.eachroot.org')
 assert.match(read('robots.txt'), /Sitemap: https:\/\/docs\.eachroot\.org\/sitemap\.xml/)
 assert(existsSync(dist + '/share.png'))
 assert(existsSync(dist + '/404.html'))
+const ico = readFileSync(dist + '/favicon.ico')
+const sizes = ['16x16', '32x32', '48x48', '64x64']
+assert.equal(ico.readUInt32LE(0), 0x00010000, 'Invalid ICO header')
+assert.equal(ico.readUInt16LE(4), sizes.length, 'Unexpected ICO image count')
+const layers = sizes.map((_, i) => {
+  const entry = 6 + 16 * i
+  const offset = ico.readUInt32LE(entry + 12)
+  const length = ico.readUInt32LE(entry + 8)
+  assert(offset >= 6 + 16 * sizes.length && offset + length <= ico.length, 'Invalid ICO image bounds')
+  const png = ico.subarray(offset, offset + length)
+  assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a', 'Missing PNG in favicon')
+  assert.equal(png.readUInt32BE(16), ico[entry])
+  assert.equal(png.readUInt32BE(20), ico[entry + 1])
+  return ico[entry] + 'x' + ico[entry + 1]
+})
+assert.deepEqual(layers.sort(), sizes, 'Unexpected favicon resolutions')
 const sourcePages = readdirSync('docs', { recursive: true }).map(p => p.replaceAll('\\', '/'))
   .filter(p => p.endsWith('.md') && !p.startsWith('.vitepress/'))
 assert.deepEqual(sourcePages.sort(), expected.map(p => filename(p).slice(1).replace(/\.html$/, '.md')).sort())
@@ -32,6 +48,7 @@ for (const path of expected) {
   const zh = path.startsWith('/zh/')
   const other = zh ? path.slice(3) : '/zh' + path
   const ids = new Set(), links = new Set()
+  const icons = []
   let h1 = 0, h2 = 0, canonical, lang, description, image
   const alternates = {}
   visit(parse(html), (tag, attrs) => {
@@ -40,6 +57,11 @@ for (const path of expected) {
     if (tag === 'h2') h2++
     if (attrs.id) ids.add(attrs.id)
     if (tag === 'link' && attrs.rel === 'canonical') canonical = attrs.href
+    if (tag === 'link' && attrs.rel === 'icon') {
+      icons.push([attrs.href, attrs.sizes])
+      if (attrs.href === '/favicon.ico') assert.equal(attrs.type, 'image/x-icon', path)
+      if (attrs.href === '/book.svg') assert.equal(attrs.type, 'image/svg+xml', path)
+    }
     if (tag === 'link' && attrs.rel === 'alternate') alternates[attrs.hreflang] = attrs.href
     if (tag === 'meta' && attrs.name === 'description') description = attrs.content
     if (attrs.property === 'og:image') image = attrs.content
@@ -59,6 +81,10 @@ for (const path of expected) {
   assert.equal(h1, 1, path)
   assert(h2 >= 2 && description?.length > 10, path)
   assert.equal(canonical, origin + path, path)
+  assert.deepEqual(icons, [
+    ['/favicon.ico', sizes.join(' ')],
+    ['/book.svg', 'any']
+  ], path + ' needs the ICO fallback followed by the SVG icon')
   assert.equal(image, origin + '/share.png', path)
   assert.equal(alternates['zh-CN'], origin + (zh ? path : other))
   assert.equal(alternates.en, origin + (zh ? other : path))
