@@ -33,4 +33,4 @@ KinTalk-kit first uses the publisher's configuration, followed by `data-topic`, 
 2. For a manually embedded widget, preserve that exact value in `data-topic`. An explicit topic uses HTTPS, ends in a lowercase UUID and trailing slash and fits in 255 bytes. Use a separate value for each article.
 3. Keep the same relay while checking the new page. Confirm that an earlier reply appears under the right article. Moving to a different relay requires a separate history plan.
 
-See [KinTalk-kit’s topic rules](https://github.com/eachroot/kintalk-kit#文章标识) for generated identifiers.
+See [KinTalk-kit’s topic rules](https://github.com/eachroot/kintalk-kit#article-topics) for generated identifiers.

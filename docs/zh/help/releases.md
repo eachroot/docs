@@ -4,16 +4,16 @@ description: "对照邻页 Microsoft Store、GitHub 和 Android 渠道，判断�
 
 # 版本与发布渠道
 
-版本核对日期为 **2026 年 12 月 16 日**。安装前以链接中的分发渠道为准。源码仓库中的更改可能早于安装包发布。
+版本核对日期为 **2026 年 12 月 17 日**。安装前以链接中的分发渠道为准。源码仓库中的更改可能早于安装包发布。
 
 ## Windows
 
 | 分发渠道 | 已核对版本 | 使用提示 |
 | --- | --- | --- |
 | [Microsoft Store](https://apps.microsoft.com/detail/9NJ4SKP15ZSD) | 0.3.0（0.3.0.0 x64） | 沿用原商店条目，内置[邻语评论](/zh/kintalk/kinpage) |
-| [GitHub 独立安装包](https://github.com/eachroot/kinpage/releases/latest) | 0.2.0 x64 | 独立安装程序与校验文件，服务地址手动填写 |
+| [GitHub 独立安装包](https://github.com/eachroot/kinpage/releases/latest) | 0.3.1 x64 | [独立安装包与校验步骤](/zh/kinpage/install)。安装包未签名，启用邻语的站点重新发布后支持访客留言。 |
 
-使用独立版 0.2.0 时，邻存填写 `https://kinpin.eachroot.com`，邻通填写 `https://kinlink.eachroot.com`。已有安装建议沿用原来的[更新渠道](/zh/kinpage/install)。
+若仍使用独立版 0.2.0，邻存填写 `https://kinpin.eachroot.com`，邻通填写 `https://kinlink.eachroot.com`。已有安装建议沿用原来的[更新渠道](/zh/kinpage/install)。
 
 ## Android
 

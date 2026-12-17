@@ -4,7 +4,7 @@ description: "使用 Docker Compose 新建邻存与 Kubo 实例，验证本地�
 
 # 自建 KinPin
 
-以下步骤仅用于**新实例**。已有部署请先按[邻存运维说明](https://github.com/eachroot/kinpin#服务器配置)核对 Compose 项目名和数据卷。
+以下步骤仅用于**新实例**。已有部署请先按[邻存运维说明](https://github.com/eachroot/kinpin/blob/main/README.zh-CN.md#服务器配置)核对 Compose 项目名和数据卷。
 
 ## 在本机启动
 
@@ -29,7 +29,7 @@ curl.exe -fsS --noproxy localhost http://localhost:8790/healthz
 
 ## 验证实际存储
 
-对外使用前，按[服务器配置](https://github.com/eachroot/kinpin#服务器配置)设置自己的域名与 HTTPS。登记一个测试 IPNS 来源，等[核验路径与目标一致](/zh/kinpin/verify)。让原发布端离线，打开首页、图片和一个快照。
+对外使用前，按[服务器配置](https://github.com/eachroot/kinpin/blob/main/README.zh-CN.md#服务器配置)设置自己的域名与 HTTPS。登记一个测试 IPNS 来源，等[核验路径与目标一致](/zh/kinpin/verify)。让原发布端离线，打开首页、图片和一个快照。
 
 ## 同时保护两个数据卷
 

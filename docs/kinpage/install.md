@@ -16,15 +16,17 @@ Store **0.3.0** includes the KinTalk comments plugin. See [release channels](/he
 
 ## Standalone installer
 
-The [GitHub release for 0.2.0](https://github.com/eachroot/kinpage/releases/tag/v0.2.0) provides `kinpage-safe-setup-0.2.0-amd64.exe` and `SHA256SUMS.txt`. Download both from that release. In the download directory run this PowerShell command.
+The [GitHub release for 0.3.1](https://github.com/eachroot/kinpage/releases/tag/v0.3.1) provides `kinpage-safe-setup-0.3.1-amd64.exe` and `SHA256SUMS.txt`. Download both from that release. In the download directory run this PowerShell command.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\kinpage-safe-setup-0.2.0-amd64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\kinpage-safe-setup-0.3.1-amd64.exe
 ```
 
-Match every digit against the line for the same filename. Stop if it differs. Check the publisher and respect Windows security warnings. Quit KinPage before running the installer.
+Match every digit against the line for the same filename. Stop if it differs. The GitHub installer and MSIX are unsigned. Keep Windows security settings enabled. For signed updates, use the Microsoft Store.
 
-In **0.2.0**, enter `https://kinpin.eachroot.com` for hosting and `https://kinlink.eachroot.com` for phone pairing. The built-in KinTalk instructions require a newer build.
+To upgrade an existing standalone installation, back up your library, quit KinPage and keep the existing installation directory. In 0.3.1, the application is named `KinPage.exe`.
+
+If you still run **0.2.0**, enter `https://kinpin.eachroot.com` for hosting and `https://kinlink.eachroot.com` for phone pairing. The built-in KinTalk instructions require a newer build.
 
 ## Before and after an update
 

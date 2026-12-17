@@ -4,7 +4,7 @@ description: "Enable optional features, find their settings and check which chan
 
 # Manage built-in plugins
 
-These steps use the plugin manager in the Windows Store 0.3.0 series. Check [your channel](/help/releases) first if you cannot find it.
+These steps use the plugin manager in Store 0.3.0 and standalone 0.3.1 for Windows. Check [your channel](/help/releases) first if you cannot find it.
 
 ## Turn on one feature
 

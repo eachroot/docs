@@ -16,15 +16,17 @@ description: "选择 Windows x64 商店版或 GitHub 独立安装包，核对版
 
 ## 独立安装包
 
-打开 [GitHub 0.2.0 发布页](https://github.com/eachroot/kinpage/releases/tag/v0.2.0)，从同一次发布下载 `kinpage-safe-setup-0.2.0-amd64.exe` 和 `SHA256SUMS.txt`。在下载目录用 PowerShell 运行以下命令。
+打开 [GitHub 0.3.1 发布页](https://github.com/eachroot/kinpage/releases/tag/v0.3.1)，从同一次发布下载 `kinpage-safe-setup-0.3.1-amd64.exe` 和 `SHA256SUMS.txt`。在下载目录用 PowerShell 运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\kinpage-safe-setup-0.2.0-amd64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\kinpage-safe-setup-0.3.1-amd64.exe
 ```
 
-找到校验文件中对应同名安装包的那一行，逐位比对。数值不一致时停止安装。核对发布来源，留意 Windows 安全提示。运行安装包前先退出邻页。
+找到校验文件中对应同名安装包的那一行，逐位比对。数值不一致时停止安装。GitHub 上的 EXE 和 MSIX 均未签名，请保留 Windows 安全设置。需要签名更新时，请使用 Microsoft Store。
 
-在 **0.2.0** 中，托管地址手动填写 `https://kinpin.eachroot.com`，手机配对地址填写 `https://kinlink.eachroot.com`。内置邻语评论需要更新的版本。
+升级已有独立版时，先备份资料库并退出邻页，保留原安装目录。0.3.1 的主程序名为 `KinPage.exe`。
+
+仍使用 **0.2.0** 时，托管地址手动填写 `https://kinpin.eachroot.com`，手机配对地址填写 `https://kinlink.eachroot.com`。内置邻语评论需要更新的版本。
 
 ## 升级前后检查
 

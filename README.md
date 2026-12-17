@@ -1,9 +1,21 @@
-# EachRoot Docs · 森邻文档
+# [![EachRoot Docs](readme-assets/header.svg)](https://docs.eachroot.org/)
 
-[English](https://docs.eachroot.org/) · [简体中文](https://docs.eachroot.org/zh/) · [EachRoot](https://eachroot.org/)
+**English** · [简体中文](README.zh-CN.md) · [Browse all guides](https://docs.eachroot.org/) · [How EachRoot works](https://docs.eachroot.org/start/overview.html)
 
-User guides for KinPage, KinPin, KinTalk and KinLink. The site also includes
-self-hosting instructions, developer references, privacy guidance and troubleshooting.
+Build your personal site, keep it online and connect with readers on your own terms.
+
+## What would you like to do?
+
+| Start here | How to tell it worked |
+| --- | --- |
+| **[Publish your first post](https://docs.eachroot.org/start/first-site.html)** with [KinPage for Windows](https://docs.eachroot.org/kinpage/install.html) | Open the public link on a second device and check the article and its images. |
+| **[Pair an Android phone](https://docs.eachroot.org/kinlink/pair.html)** with your computer | Your phone shows the desktop online and lists the sites you can send drafts to. |
+| **[Keep a site online](https://docs.eachroot.org/kinpin/connect.html)** with KinPin | [Verify the root CID](https://docs.eachroot.org/kinpin/verify.html) and open a snapshot with your computer off. |
+| **Add comments** [in KinPage](https://docs.eachroot.org/kintalk/kinpage.html) or [on another website](https://docs.eachroot.org/kintalk/embed.html) | Open a published article and look for a single discussion area below it. |
+
+If a step fails, check [your release channel](https://docs.eachroot.org/help/releases.html), [service status](https://status.eachroot.org/) and the [troubleshooting guide](https://docs.eachroot.org/help/troubleshooting.html).
+
+**For operators and developers** · [Choose a service to host](https://docs.eachroot.org/hosting/choose.html) · [Domains and protocols](https://docs.eachroot.org/developers/endpoints.html) · [APIs and receipts](https://docs.eachroot.org/developers/api.html)
 
 ## Preview and verify
 
@@ -22,7 +34,7 @@ and open the production build in headless Chrome. To inspect it manually, use
 ## Edit a guide
 
 1. Update the Markdown in `docs/` and its counterpart with the same path under
-   `docs/zh/`. For a new page, add its slug and titles to `docs/.vitepress/guides.mjs`.
+   `docs/zh/`. For a new page, add its slug and titles to [the guide index](docs/.vitepress/guides.mjs).
 2. Write task-based steps with an expected result and a recovery path. Verify
    product names, service addresses and version-specific behavior against the
    relevant [EachRoot repository](https://github.com/eachroot) and distribution channel.
@@ -33,4 +45,4 @@ and open the production build in headless Chrome. To inspect it manually, use
    To roll back, revert the relevant change through another checked pull request.
 
 The wordmark and product illustrations follow EachRoot's visual identity.
-Source files live in `docs/public/`. The custom theme lives in `docs/.vitepress/theme/`.
+Source files live in [docs/public/](docs/public/). The custom theme lives in [the theme directory](docs/.vitepress/theme/).

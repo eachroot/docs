@@ -33,4 +33,4 @@ KinTalk-kit 优先使用发布器配置，其次是 `data-topic`、页面规范�
 2. 手动嵌入的组件可将原值完整保存在 `data-topic` 中。显式标识使用 HTTPS，以小写 UUID 和斜杠结尾，长度不超过 255 字节。每篇文章使用独立值。
 3. 先保留原中继，在新页面核对旧回复是否仍对应正确的文章。更换中继时还需单独安排历史记录迁移。
 
-生成标识的详细规则见 [KinTalk-kit 文章标识](https://github.com/eachroot/kintalk-kit#文章标识)。
+生成标识的详细规则见 [KinTalk-kit 文章标识](https://github.com/eachroot/kintalk-kit/blob/main/README.zh-CN.md#文章标识)。

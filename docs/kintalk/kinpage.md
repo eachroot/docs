@@ -4,7 +4,7 @@ description: "Turn on Nostr comments for one KinPage site, publish the local wid
 
 # Enable KinTalk in KinPage
 
-Use [KinPage for Windows from the Store](/kinpage/install) with the comments plugin. For an independently maintained HTML template, follow the [one-line embed](/kintalk/embed).
+Use [KinPage for Windows](/kinpage/install) with the comments plugin. Standalone 0.3.1 supports guest comments. Store 0.3.0 requires a Nostr signer. For an independently maintained HTML template, follow the [one-line embed](/kintalk/embed).
 
 ## Enable the plugin and the site
 
@@ -19,8 +19,8 @@ Save and republish. Visit the actual HTTPS article. KinPage publishes the compon
 
 Expect one discussion area below the article. With KinTalk-kit 1.1 or later, try a [guest comment and reply](/kintalk/threads) on a dedicated test article without an extension.
 
-Pages published by Store 0.3.0 use an older script that requires a Nostr signer. Updating the CDN does not change those pages. Republish using a KinPage build that includes the updated component, then check for **Post as** on the new page. Do not add a second script.
+Pages published by Store 0.3.0 use an older script that requires a Nostr signer. Updating the CDN does not change those pages. Republish with the updated component included in standalone 0.3.1, then check for **Post as** on the new page. Do not add a second script.
 
 ## If two forms appear
 
-Check for a second script in custom code or the template. Some Store 0.3.0 templates may render duplicate forms even with a single integration. The [source fix](https://github.com/eachroot/kinpage/pull/180) takes effect on published pages after installing a build containing it and republishing. Record the template and installed version when reporting this symptom.
+Check for a second script in custom code or the template. Some Store 0.3.0 templates may render duplicate forms even with a single integration. Standalone 0.3.1 includes the [fix](https://github.com/eachroot/kinpage/pull/180). Republish with a build containing the fix to update the public page. Record the template and installed version when reporting this symptom.

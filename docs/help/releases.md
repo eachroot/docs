@@ -4,16 +4,16 @@ description: "Compare the KinPage Microsoft Store, GitHub and Android channels a
 
 # Release channels and version notes
 
-Version check on **16 December 2026**. Check the linked distribution channel before installing. A change in the source repository can precede the next distributed build.
+Version check on **17 December 2026**. Check the linked distribution channel before installing. A change in the source repository can precede the next distributed build.
 
 ## Windows
 
 | Distribution | Version checked | What to look for |
 | --- | --- | --- |
 | [Microsoft Store](https://apps.microsoft.com/detail/9NJ4SKP15ZSD) | 0.3.0 (0.3.0.0 x64) | Existing Store listing, built-in [KinTalk](/kintalk/kinpage) |
-| [GitHub standalone](https://github.com/eachroot/kinpage/releases/latest) | 0.2.0 x64 | Separate setup file and checksums, manual service addresses |
+| [GitHub standalone](https://github.com/eachroot/kinpage/releases/latest) | 0.3.1 x64 | [Verify the unsigned installer](/kinpage/install). Republish to enable guest comments on KinTalk sites. |
 
-For standalone 0.2.0, enter `https://kinpin.eachroot.com` for KinPin and `https://kinlink.eachroot.com` for KinLink. Stay on the same [update channel](/kinpage/install) when upgrading an existing installation.
+If you still use standalone 0.2.0, enter `https://kinpin.eachroot.com` for KinPin and `https://kinlink.eachroot.com` for KinLink. Stay on the same [update channel](/kinpage/install) when upgrading an existing installation.
 
 ## Android
 
