@@ -44,7 +44,8 @@ export default defineConfig({
   sitemap: { hostname: origin + '/' },
   lastUpdated: false,
   head: [
-    ['link', { rel: 'icon', href: '/book.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'icon', href: '/favicon.ico', type: 'image/x-icon', sizes: '16x16 32x32 48x48 64x64' }],
+    ['link', { rel: 'icon', href: '/book.svg', type: 'image/svg+xml', sizes: 'any' }],
     ['meta', { name: 'theme-color', content: '#c3efd7' }],
     ['meta', { property: 'og:site_name', content: 'EachRoot Docs' }],
     ['meta', { property: 'og:image', content: origin + '/share.png' }],
