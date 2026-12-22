@@ -1,5 +1,5 @@
 ---
-description: "本地启动设备中继，配置保留 WebSocket 升级和发布回执的 HTTPS 反向代理。"
+description: "本地启动设备中继，配置 HTTPS 反向代理，确保请求能升级到 WebSocket，发布回执能正常返回。"
 ---
 
 # 自建 KinLink 设备中继
@@ -26,8 +26,8 @@ go build -o kin-remote ./cmd/kin-remote
 
 原样转发 `/remote/v1/`，避免跨域跳转。保留 WebSocket 升级、请求路径、查询参数、授权头、`X-KinLink-Desktop-Id` 和 `Idempotency-Key`。避免缓存响应或在日志中记录凭据。
 
-## 验证完整往返
+## 从手机交稿到收到回执，完整测试一次
 
-检查公网健康端点。在 Windows「手机远程」中输入自己的 HTTPS 源地址，重启核对保存的地址。[配对测试手机](/zh/kinlink/pair)，交一篇带图的测试稿，断线再连接，确认[找回的是原任务](/zh/kinlink/send)。
+从公网访问中继的健康检查接口。在 Windows「手机远程」中输入自己的 HTTPS 源地址，重启邻页后核对保存的地址是否正确。[配对测试手机](/zh/kinlink/pair)，交一篇带图的测试稿，断线再连接，确认[找回的是原任务](/zh/kinlink/send)。
 
 已有服务迁移域名前，先核对待交稿件。变更源地址后需要重新配对。

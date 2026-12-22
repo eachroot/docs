@@ -15,7 +15,7 @@ function locale(zh) {
   return {
     label, lang: zh ? 'zh-CN' : 'en',
     title: t('EachRoot Docs', '森邻文档'),
-    description: t('Guides to publishing and reading personal websites with EachRoot.', '使用森邻发布、托管和阅读个人网站的操作指南。'),
+    description: t('Guides to publishing and reading personal websites with EachRoot.', '了解如何用森邻发布和托管个人网站，以及如何订阅和阅读文章。'),
     themeConfig: {
       siteTitle: t('Docs', '文档'),
       sidebar,

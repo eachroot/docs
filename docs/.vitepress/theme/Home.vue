@@ -8,7 +8,7 @@ const zh = computed(() => lang.value === 'zh-CN')
 const t = (en, cn) => zh.value ? cn : en
 const url = slug => t('/', '/zh/') + slug + '.html'
 const products = [
-  ['kinpage', 'KinPage', '邻页', 'kinpage/install', 'Write, publish and follow sites on Windows.', '用电脑写作、发布个人站点，订阅和阅读。'],
+  ['kinpage', 'KinPage', '邻页', 'kinpage/install', 'Write, publish and follow sites on Windows.', '用 Windows 电脑写作、发布个人网站，也能订阅和阅读其他站点的文章。'],
   ['kinpin', 'KinPin', '邻存', 'kinpin/connect', 'Keep your site online when your computer is off.', '托管整站，关机后读者仍能访问。'],
   ['kintalk', 'KinTalk', '邻语', 'kintalk/embed', 'Add comments and replies to a static website.', '给静态网站添加评论和回复。'],
   ['kinlink', 'KinLink', '邻通', 'kinlink/pair', 'Send a post from Android to your desktop.', '手机写稿，交给已配对的电脑发布。']
@@ -19,7 +19,7 @@ const quick = [
   ['kintalk/kinpage','Enable comments in KinPage','在邻页中启用评论'],
   ['kinlink/send','Recover a publishing receipt','找回手机交稿回执'],
   ['developers/endpoints','Find the right service address','查找服务地址'],
-  ['help/releases','Compare release channels','对照商店版和独立版']
+  ['help/releases','Compare release channels','查看商店版与独立版的区别']
 ]
 </script>
 

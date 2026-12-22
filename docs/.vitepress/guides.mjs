@@ -3,7 +3,7 @@ export const groups = [
   ['Start here', '开始使用', [
     ['start/overview', 'How EachRoot works', '认识森邻'],
     ['start/first-site', 'Publish your first post', '创建站点并发布第一篇文章'],
-    ['start/offline', 'Keep a site online', '电脑关机后继续访问']
+    ['start/offline', 'Keep a site online', '电脑关机后，如何让网站保持在线']
   ]],
   ['KinPage', 'KinPage · 邻页', [
     ['kinpage/install', 'Install and update', '安装与升级'],

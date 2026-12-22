@@ -4,7 +4,7 @@ description: "从公开源码构建调试 APK，安装后先验证离线写稿�
 
 # 构建 Android 版邻页
 
-邻页移动端目前提供 Android 源码构建。手机可以离线写稿、阅读订阅，把确认发布的稿件交给 Windows 版邻页。IPFS 发布由电脑执行。
+目前需要从源码构建 Android 版邻页。你可以在手机上离线写稿、阅读订阅文章，确认发布后再把稿件交给 Windows 版邻页。IPFS 发布由电脑执行。
 
 ## 准备测试设备
 
@@ -24,8 +24,8 @@ Set-Location kinpage-mobile/native-android
 .\gradlew.bat :app:installDebug
 ```
 
-调试版包名为 `org.eachroot.kinpage.mobile.debug`，产物位于 `app/build/outputs/apk/debug/app-debug.apk`。不同包名使用独立的本地存储。切换安装版本前，请另存未发布的内容。
+调试版包名为 `org.eachroot.kinpage.mobile.debug`，产物位于 `app/build/outputs/apk/debug/app-debug.apk`。包名不同的应用各自保存本地数据。切换安装版本前，请另存未发布的内容。
 
 ## 验证离线写稿
 
-新建一篇短稿，离开编辑器，断网后重新打开。恢复网络后再[配对 Windows 电脑](/zh/kinlink/pair)。调试版仅用于自己控制的设备。构建变化见 [Android 仓库](https://github.com/eachroot/kinpage-mobile)。
+新建一篇短稿，离开编辑器，断网后重新打开。恢复网络后再[配对 Windows 电脑](/zh/kinlink/pair)。调试版仅用于自己控制的设备。构建方式的变更见 [Android 仓库](https://github.com/eachroot/kinpage-mobile)。

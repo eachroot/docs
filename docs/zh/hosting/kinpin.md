@@ -25,12 +25,12 @@ docker compose up --build -d
 curl.exe -fsS --noproxy localhost http://localhost:8790/healthz
 ```
 
-预期 HTTP 200，返回 `{"status":"ok"}`。保持 Kubo 管理接口仅内部可用。
+接口应返回 HTTP 200，响应体为 `{"status":"ok"}`。确保 Kubo 管理接口仅供内部使用。
 
 ## 验证实际存储
 
-对外使用前，按[服务器配置](https://github.com/eachroot/kinpin/blob/main/README.zh-CN.md#服务器配置)设置自己的域名与 HTTPS。登记一个测试 IPNS 来源，等[核验路径与目标一致](/zh/kinpin/verify)。让原发布端离线，打开首页、图片和一个快照。
+对外使用前，按[服务器配置](https://github.com/eachroot/kinpin/blob/main/README.zh-CN.md#服务器配置)设置自己的域名与 HTTPS。登记一个用于测试的 IPNS 名称，等[核验路径与目标一致](/zh/kinpin/verify)。让原发布端离线，打开首页、图片和一个快照。
 
 ## 同时保护两个数据卷
 
-默认项目使用 `kinpin_hosting-state` 与 `kinpin_kubo-data`。检查实际挂载，制作两者的一致备份，单独保管配套设置。改动项目名可能创建空卷。升级后看不到站点时，先核对挂载，再决定是否重新登记。
+默认项目使用 `kinpin_hosting-state` 与 `kinpin_kubo-data`。核对实际挂载的数据卷，同时备份两个卷，确保数据一致。相关配置请单独保存。改动项目名可能创建空卷。升级后看不到站点时，先核对挂载，再决定是否重新登记。
