@@ -1,5 +1,5 @@
 ---
-description: "在静态 HTTPS 文章页使用 KinTalk-kit 加入 Nostr 讨论，保留原来的内容发布方式。"
+description: "用 KinTalk-kit 为通过 HTTPS 访问的静态文章页添加 Nostr 评论区，保留原来的内容发布方式。"
 ---
 
 # 在普通网站接入邻语评论
@@ -16,7 +16,7 @@ description: "在静态 HTTPS 文章页使用 KinTalk-kit 加入 Nostr 讨论，
 <script src="https://cdn.eachroot.com/kintalk/v1/comments.js" defer></script>
 ```
 
-用新窗口打开文章，讨论区应出现在脚本所在的位置。如果从网页头部加载，组件会依次寻找 article、main、body 并附加到末尾。可对照[邻语在线演示](https://kintalk.eachroot.org/zh/#guide)。
+用新窗口打开文章，讨论区应出现在脚本所在的位置。如果从网页头部加载，组件会依次寻找 article、main、body 并将评论区插入第一个匹配元素的末尾。可对照[邻语在线演示](https://kintalk.eachroot.org/zh/#guide)。
 
 ## 选择脚本来源
 
@@ -32,4 +32,4 @@ description: "在静态 HTTPS 文章页使用 KinTalk-kit 加入 Nostr 讨论，
 
 ## 用两篇文章检查
 
-分别打开两篇文章，每页应只有一个讨论区，而且[讨论标识](/zh/kintalk/threads)各不相同。检查脚本加载成功、浏览器已连上中继。如果文章仅靠查询参数或片段区分，在开放评论前先为每篇文章指定独立的规范网址或显式标识。
+分别打开两篇文章，每页应只有一个讨论区，而且[讨论标识](/zh/kintalk/threads)各不相同。检查脚本是否加载成功、浏览器是否已连上中继。如果文章仅靠查询参数或片段区分，在开放评论前先为每篇文章指定独立的规范网址或显式标识。

@@ -1,5 +1,5 @@
 ---
-description: "为一个邻页站点开启 Nostr 评论，随站点发布本地组件，再到公开文章核对。"
+description: "为一个邻页站点开启 Nostr 评论，将本地评论组件与站点一起发布，再打开公开文章确认评论区是否正常显示。"
 ---
 
 # 在邻页启用邻语评论
@@ -9,13 +9,13 @@ description: "为一个邻页站点开启 Nostr 评论，随站点发布本地�
 ## 分别开启插件与站点开关
 
 1. 打开「设置 → 更多设置 → 插件」，启用「Nostr 评论」。
-2. 选定目标站点，应用支持的内置模板，例如 Notebook。
+2. 选定目标站点，选择一款支持评论的内置模板，例如 Notebook。
 3. 在「站点设置 → Nostr 评论」中勾选「在发布的网站上开放评论」。核对中继为 `wss://kintalk.eachroot.com/` 或[自建中继](/zh/hosting/kintalk)。
 4. 站点有 IPNS 地址时，评论根地址可以留空。其他站点填写固定 HTTPS 根地址。更新模板时沿用已有根地址。
 
 ## 发布并检查
 
-保存后重新发布，到真实的 HTTPS 文章页查看。邻页将组件放在站点的 `kinpage-plugins/kintalk/comments.js`，自定义代码中无需再粘贴 CDN 脚本。
+保存后重新发布，通过 HTTPS 打开已发布的文章页，查看评论区。邻页将组件放在站点的 `kinpage-plugins/kintalk/comments.js`，自定义代码中无需再粘贴 CDN 脚本。
 
 文章下方应当只有一个讨论区。使用 KinTalk-kit 1.1 或更新版本时，可在未安装插件的浏览器中打开测试文章，验证[访客留言和回复](/zh/kintalk/threads)。
 
